@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Dorra ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="lock.css" />
+  <link rel="stylesheet" href="puzzle-photo.css" />
+  <link rel="stylesheet" href="letter-parchment.css" />
+</head>
+<body>
+  <div id="petals" aria-hidden="true"></div><div id="sparkles" aria-hidden="true"></div>
+
+  <main>
+    <section id="lock-screen" class="screen">
+      <div class="ambient orb one"></div><div class="ambient orb two"></div>
+      <div class="lock-card">
+        <div id="lock-heart" class="lock-heart"><span class="heart">♥</span><span id="heart-letter">D</span><span id="lock-icon">⌑</span></div>
+        <p class="eyebrow">A little love note</p><h1>For Dorra <span>♥</span></h1>
+        <p class="intro">This little surprise is only for one special person.</p>
+        <form id="password-form">
+          <input id="password" type="password" inputmode="numeric" readonly placeholder="Our secret..." aria-label="Secret code" />
+          <div class="pin-pad" aria-label="Number keypad">
+            <button type="button" data-number="1">1</button><button type="button" data-number="2">2</button><button type="button" data-number="3">3</button>
+            <button type="button" data-number="4">4</button><button type="button" data-number="5">5</button><button type="button" data-number="6">6</button>
+            <button type="button" data-number="7">7</button><button type="button" data-number="8">8</button><button type="button" data-number="9">9</button>
+            <button type="button" class="clear-pin" aria-label="Delete last number">⌫</button><button type="button" data-number="0">0</button><button type="submit" class="round-btn" aria-label="Unlock">→</button>
+          </div>
+        </form>
+        <p id="password-error" role="alert"></p><p id="password-hint"></p>
+      </div>
+      
+    </section>
+
+    <section id="experience" class="hidden">
+      <header class="hero"><p class="eyebrow">chapter one</p><h1>Put our memories<br>back together <span>♥</span></h1><p>Some things are worth taking your time for.</p></header>
+      <!-- EDIT PUZZLE PHOTO HERE: replace images/puzzle.jpg.jpg with your own photo path if you change the image file name. -->
+      <section class="puzzle-section reveal">
+        <div><div id="puzzle" class="puzzle" style="--puzzle-image:url('images/puzzle.jpg.jpg')" aria-label="Photo puzzle"></div><p class="hint">Drag the pieces into their matching places.</p></div>
+        <aside class="reference"><p class="eyebrow">a little reference</p><div class="reference-photo" style="background-image:linear-gradient(#c1436366,#f7b0a966),url('images/puzzle.jpg.jpg')"><span>Our<br>memory</span></div><p>Take your time <span>♥</span></p></aside>
+      </section>
+      <p id="puzzle-message" class="puzzle-message"></p>
+
+      <section id="letter-section" class="letter-wrap hidden">
+        <article class="letter-card"><div class="wax">♥</div><p class="eyebrow">for you, always</p><h2>My Dearest Dorra <span>♥</span></h2>
+          <div class="letter-body"><p>If you're reading this, it means you solved our little puzzle.</p><p>Kind of like us.</p><p>Life isn't always perfectly arranged. Sometimes everything feels confusing and out of place, but somehow every piece finds where it belongs.</p><p>Meeting you made my life brighter than I ever expected.</p><p>Every laugh we've shared, every conversation, every memory we've created has become something I treasure.</p><p>Thank you for making ordinary days feel special.</p><p>Thank you for believing in me.</p><p>Thank you for always being yourself.</p><p>Your smile can brighten even my darkest days, and your happiness means more to me than words could ever explain.</p><p>I don't know what tomorrow will bring, but I know one thing...</p><p>I hope we're still creating memories together.</p><p>No matter how much time passes...</p><p>I will always choose you.</p><p>I love you more than words can ever describe.</p><p class="signature">Forever yours,<br>♥ Wissem</p></div>
+        </article>
+      </section>
+
+      <section class="timer-section reveal"><p class="eyebrow">every second with you</p><h2>We've Been Together For <span>♥</span></h2><div id="timer" class="timer"></div></section>
+
+      <section class="playlist reveal"><div class="playlist-heading"><div><p class="eyebrow">the soundtrack of us</p><h2>Our Playlist <span>♥</span></h2><p>Every song reminds me of you.</p></div><div class="mini-player"><button id="prev">‹</button><button id="master-play" class="master-play">▶</button><button id="next">›</button></div></div>
+        <div id="song-list" class="song-list"></div><div class="player-bar"><span id="current-time">0:00</span><input id="seek" type="range" min="0" max="100" value="0"><span id="duration">0:00</span><span class="volume">♬ <input id="volume" type="range" min="0" max="1" step=".05" value=".7"></span></div><p class="playlist-note">These songs will always remind me of us <span>♥</span></p>
+      </section>
+
+      
+      <section class="final reveal"><p>And in every version of tomorrow...</p><button id="love-button" class="love-button">I Love You <span>♥</span></button></section>
+    </section>
+  </main>
+  <div class="music-float"><audio id="audio"></audio><button id="floating-play">♫ <span>Play Our Song</span> ♥</button></div>
+  <
+  <div id="playlist-data" hidden>
+    <div class="song-data" data-title="Bloodstream" data-artist="Alya Grace" data-duration="3:24" data-cover="images/bloodstream.png" data-file="music/bloodstream.mp3" data-colour="linear-gradient(135deg,#8f2946,#e98b79)"></div>
+    <div class="song-data" data-title="Daddy Issues" data-artist="The Neighbourhood" data-duration="4:20" data-cover="images/daddy-issues.png" data-file="music/The Neighbourhood - Daddy Issues (Official Video).mp3" data-colour="linear-gradient(135deg,#343434,#b98f83)"></div>
+    <div class="song-data" data-title="How Deep Is Your Love" data-artist="Calvin Harris &amp; Disciples" data-duration="3:32" data-cover="images/how-deep-is-your-love.png" data-file="music/Calvin Harris &amp; Disciples - How Deep Is Your Love.mp3" data-colour="linear-gradient(135deg,#3d5671,#79b5d1)"></div>
+    <div class="song-data" data-title="Sprinter" data-artist="Central Cee &amp; Dave" data-duration="3:50" data-cover="images/OIP.webp" data-file="music/sprinter.mp3" data-colour="linear-gradient(135deg,#765336,#d7a66b)"></div>
+  </div>
+  <!-- Internal containers used by the player; the editable song list is the block above. -->
+  <div id="photo-inputs" hidden></div><div id="song-editor" hidden></div>
+  <div id="love-overlay" class="love-overlay"><div><p>always, always</p><h2>I Love You More Than Yesterday,<br>But Less Than Tomorrow <span>♥</span> 🌷</h2><button id="close-overlay">hold this moment</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>

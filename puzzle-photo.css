@@ -1,0 +1,2 @@
+/* The 4 × 4 puzzle crops one image using its 16 background positions. */
+#puzzle .piece{background-image:var(--puzzle-image);background-size:400% 400%;background-repeat:no-repeat;background-color:#d98698}.reference-photo{background-size:cover;background-position:center}.cover{background-color:#9e3856}.music-float{display:none!important}.active .cover{animation:none!important}
